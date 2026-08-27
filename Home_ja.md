@@ -8,4 +8,4 @@
 
 | プラン | 日付 | 追跡 | English |
 |---|---|---|---|
-| [Relaypublisher macOS Manifest Skill](plan/2026-08-27/relaypublisher-macos-manifest-skill_ja) | 2026-08-27 | [Issue #35](https://github.com/tfsugjp/skills/issues/35) | [English](plan/2026-08-27/relaypublisher-macos-manifest-skill) |
+| [Relaypublisher macOS Manifest Skill](relaypublisher-macos-manifest-skill_ja) | 2026-08-27 | [Issue #35](https://github.com/tfsugjp/skills/issues/35) | [English](relaypublisher-macos-manifest-skill) |
