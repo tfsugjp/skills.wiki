@@ -9,3 +9,4 @@ Implementation plans for this repository, organized by category. Each plan recor
 | Plan | Date | Tracking | 日本語 |
 |---|---|---|---|
 | [Relaypublisher macOS Manifest Skill](relaypublisher-macos-manifest-skill) | 2026-08-27 | [Issue #35](https://github.com/tfsugjp/skills/issues/35) | [日本語](relaypublisher-macos-manifest-skill_ja) |
+| [Relaypublisher Manifest: Assignments, Categories, and macOS Scripts Validation](relaypublisher-manifest-assignments-categories-scripts) | 2026-08-27 | [Issue #42](https://github.com/tfsugjp/skills/issues/42) | [日本語](relaypublisher-manifest-assignments-categories-scripts_ja) |

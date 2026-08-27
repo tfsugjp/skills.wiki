@@ -9,3 +9,4 @@
 | プラン | 日付 | 追跡 | English |
 |---|---|---|---|
 | [Relaypublisher macOS Manifest Skill](relaypublisher-macos-manifest-skill_ja) | 2026-08-27 | [Issue #35](https://github.com/tfsugjp/skills/issues/35) | [English](relaypublisher-macos-manifest-skill) |
+| [Relaypublisher Manifest: Assignments・Categories・macOS Scripts の検証](relaypublisher-manifest-assignments-categories-scripts_ja) | 2026-08-27 | [Issue #42](https://github.com/tfsugjp/skills/issues/42) | [English](relaypublisher-manifest-assignments-categories-scripts) |
