@@ -18,7 +18,7 @@ The skill does not initialize Git, create remotes, create Issues or Work Items, 
 
 ## Language profiles
 
-MIT repositories use Japanese agent responses, English comments, documents, and commit messages, with `_ja.md` translations where appropriate. Non-MIT repositories use Japanese comments and documents without `_ja.md` translations. Security and license files remain English for both profiles.
+MIT repositories use Japanese agent responses, English comments, documents, and commit messages, with `_ja.md` translations where appropriate. Non-MIT repositories use Japanese comments, documents, and commit messages without `_ja.md` translations. Security and license files remain English for both profiles.
 
 ## Implementation and verification
 
