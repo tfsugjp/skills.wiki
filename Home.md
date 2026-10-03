@@ -18,3 +18,4 @@ Implementation plans for this repository, organized by category. Each plan recor
 |---|---|---|---|
 | [GitHub Wiki Plan Links and Category Indexes](https://github.com/tfsugjp/skills/wiki/github-wiki-plan-links-and-category-indexes) | 2026-09-23 | [Issue #61](https://github.com/tfsugjp/skills/issues/61) | [日本語](https://github.com/tfsugjp/skills/wiki/github-wiki-plan-links-and-category-indexes_ja) |
 | [Azure DevOps UTF-8 File-Based Requests](https://github.com/tfsugjp/skills/wiki/azure-devops-utf8-file-based-requests) | 2026-09-23 | [Issue #66](https://github.com/tfsugjp/skills/issues/66) | [日本語](https://github.com/tfsugjp/skills/wiki/azure-devops-utf8-file-based-requests_ja) |
+| [Azure DevOps Wiki Repository Hierarchy](https://github.com/tfsugjp/skills/wiki/azure-devops-wiki-repository-hierarchy) | 2026-10-04 | [Issue #73](https://github.com/tfsugjp/skills/issues/73) | [日本語](https://github.com/tfsugjp/skills/wiki/azure-devops-wiki-repository-hierarchy_ja) |
