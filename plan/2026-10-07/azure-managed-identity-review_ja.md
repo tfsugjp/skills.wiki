@@ -28,7 +28,7 @@
 - `static <path>`: Bicep のエントリファイルを Bicep CLI でコンパイルし、ARM JSON（入れ子のデプロイ、ARM 式、`--parameters`）を読み取り、Terraform（`*.tf`、または `--tf-plan-json` による `terraform show -json`）を解析し、ソースコードと `local.settings.json` から資格情報・トークンのスコープ・サービスのホストを検索します（`--map <dir>=<resource>`）。
 - `live --subscription <id>`: 読み取り専用の `az` 呼び出しだけを使います（UTF-8 の本文ファイルを渡す `az rest` による Resource Graph、Microsoft Graph を参照しないロール割り当て、FIC、マスクしたアプリ設定、Cosmos DB データプレーンの割り当て）。`--static <path>` でドリフトの指摘を追加し、`--record`/`--replay` でマスク済みの出力を保存・再利用します。
 - モデル: ID、利用者（CMK、Key Vault 参照、イメージ取得、kubelet のスロットを含む）、実際に使われる ID つきのターゲット（接続の `__clientId`、`AZURE_CLIENT_ID`、独自名のクライアント ID 設定、またはシステム割り当ての既定）、権限、FIC。ロールの ID と名前は `az role definition list` で確認済みです。
-- カバー判定: 権限はターゲットのリソースかそれより広いスコープでターゲットをカバーします。子リソース（コンテナー、キュー、シークレット、Foundry プロジェクト）に対する権限は、利用者のエンドポイントがその子を指す場合だけ有効です。ターゲット名はエンドポイント、Key Vault 参照、レジストリのログインサーバー、CMK の Key Vault URI から取得し、Event Hubs と Service Bus はリソースの種類で区別します。
+- カバー判定: 権限はターゲットのリソースか、それを含むより広いスコープでターゲットをカバーします（リソースグループは分かる場合に比較し、解決できないスコープは無効。Key Vault のシークレットとキーの操作には別のロールが必要）。子リソース（コンテナー、キュー、シークレット、Foundry プロジェクト）に対する権限は、利用者のエンドポイントがその子を指す場合だけ有効です。ターゲット名はエンドポイント、Key Vault 参照、レジストリのログインサーバー、CMK の Key Vault URI から取得し、Event Hubs と Service Bus はリソースの種類で区別します。
 - 規則: MIR000 解決できない参照、MIR001 共有された ID、MIR002 カバーする権限がないターゲット、MIR003 共有 ID の広い・特権の・一利用者だけの権限、MIR004 共有 ID の FIC または標準外の FIC、MIR005 クライアント ID の欠落・意図しない ID・どの ID とも一致しない ID、MIR006 確認が必要な RBAC 以外の権限、MIR007 ローカル開発が不足を隠す、MIR008 Azure と IaC のドリフト。
 - 出力: ID ごとの Markdown レポート（利用者と用途、権限とそれを必要とする利用者、FIC、修正方法つきの指摘）または `--json`。`--resource` はそのリソースの ID と、その ID のほかのすべての利用者をレビューします。終了コードは 0、1（警告かエラー）、2（入力エラー）です。
 
