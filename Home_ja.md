@@ -12,6 +12,7 @@
 | [Relaypublisher Manifest: Assignments・Categories・macOS Scripts の検証](https://github.com/tfsugjp/skills/wiki/relaypublisher-manifest-assignments-categories-scripts_ja) | 2026-08-27 | [Issue #42](https://github.com/tfsugjp/skills/issues/42) | [English](https://github.com/tfsugjp/skills/wiki/relaypublisher-manifest-assignments-categories-scripts) |
 | [Repository Init プラグイン](https://github.com/tfsugjp/skills/wiki/repository-init_ja) | 2026-09-20 | [Issue #55](https://github.com/tfsugjp/skills/issues/55) | [English](https://github.com/tfsugjp/skills/wiki/repository-init) |
 | [Windows Shell Safety プラグイン](https://github.com/tfsugjp/skills/wiki/windows-shell-safety_ja) | 2026-10-07 | [Issue #84](https://github.com/tfsugjp/skills/issues/84) | [English](https://github.com/tfsugjp/skills/wiki/windows-shell-safety) |
+| [Azure Managed Identity Review プラグイン](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review_ja) | 2026-10-07 | [Issue #91](https://github.com/tfsugjp/skills/issues/91) | [English](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review) |
 
 ## Documentation & Workflow
 
