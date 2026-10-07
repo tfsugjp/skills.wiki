@@ -11,6 +11,7 @@
 | [Relaypublisher macOS Manifest Skill](https://github.com/tfsugjp/skills/wiki/relaypublisher-macos-manifest-skill_ja) | 2026-08-27 | [Issue #35](https://github.com/tfsugjp/skills/issues/35) | [English](https://github.com/tfsugjp/skills/wiki/relaypublisher-macos-manifest-skill) |
 | [Relaypublisher Manifest: Assignments・Categories・macOS Scripts の検証](https://github.com/tfsugjp/skills/wiki/relaypublisher-manifest-assignments-categories-scripts_ja) | 2026-08-27 | [Issue #42](https://github.com/tfsugjp/skills/issues/42) | [English](https://github.com/tfsugjp/skills/wiki/relaypublisher-manifest-assignments-categories-scripts) |
 | [Repository Init プラグイン](https://github.com/tfsugjp/skills/wiki/repository-init_ja) | 2026-09-20 | [Issue #55](https://github.com/tfsugjp/skills/issues/55) | [English](https://github.com/tfsugjp/skills/wiki/repository-init) |
+| [Windows Shell Safety プラグイン](https://github.com/tfsugjp/skills/wiki/windows-shell-safety_ja) | 2026-10-07 | [Issue #84](https://github.com/tfsugjp/skills/issues/84) | [English](https://github.com/tfsugjp/skills/wiki/windows-shell-safety) |
 
 ## Documentation & Workflow
 
