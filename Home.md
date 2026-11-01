@@ -13,6 +13,7 @@ Implementation plans for this repository, organized by category. Each plan recor
 | [Repository Init Plugin](https://github.com/tfsugjp/skills/wiki/repository-init) | 2026-09-20 | [Issue #55](https://github.com/tfsugjp/skills/issues/55) | [日本語](https://github.com/tfsugjp/skills/wiki/repository-init_ja) |
 | [Windows Shell Safety Plugin](https://github.com/tfsugjp/skills/wiki/windows-shell-safety) | 2026-10-07 | [Issue #84](https://github.com/tfsugjp/skills/issues/84) | [日本語](https://github.com/tfsugjp/skills/wiki/windows-shell-safety_ja) |
 | [Azure Managed Identity Review Plugin](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review) | 2026-10-07 | [Issue #91](https://github.com/tfsugjp/skills/issues/91) | [日本語](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review_ja) |
+| [Native Container CLI (Japanese only)](https://github.com/tfsugjp/skills/wiki/native-container-cli_ja) | 2026-11-01 | [Issue #99](https://github.com/tfsugjp/skills/issues/99) | [日本語](https://github.com/tfsugjp/skills/wiki/native-container-cli_ja) |
 
 ## Documentation & Workflow
 
