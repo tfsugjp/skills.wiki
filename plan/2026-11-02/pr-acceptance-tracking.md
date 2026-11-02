@@ -22,11 +22,14 @@ PRs may be linked while verified acceptance checklist items remain unchecked. Co
 
 Improve the existing PR skills and the Azure Boards handoff. Read each relevant issue or work item, map criteria to implementation and verification evidence, update only verified completed checklist entries while preserving unrelated content, and read back changes. Leave incomplete or unverified criteria open. Ensure and verify PR links. Do not treat checklist updates as authorization to close an issue or transition a work item.
 
+For lengthy GitHub issue details or richer records, require issue artifacts for supporting research, designs, plans, or visualizations. Keep the issue summary and acceptance criteria in the issue body, link to the artifact, and continue the approved Wiki publication. If artifact creation or verification is unavailable, report the required work as incomplete rather than silently omitting it.
+
 ## Implementation phases
 
 1. Update GitHub PR acceptance criteria and issue linkage guidance.
 2. Update Azure Repos and Boards guidance for work item criteria and PR linkage.
 3. Synchronize applicable mirrors, bilingual documentation, and metadata.
+4. Add GitHub issue artifact creation, discovery, updates, and verification to the issue workflow and acceptance review.
 
 ## Verification
 
