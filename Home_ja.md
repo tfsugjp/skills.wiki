@@ -14,6 +14,7 @@
 | [Windows Shell Safety プラグイン](https://github.com/tfsugjp/skills/wiki/windows-shell-safety_ja) | 2026-10-07 | [Issue #84](https://github.com/tfsugjp/skills/issues/84) | [English](https://github.com/tfsugjp/skills/wiki/windows-shell-safety) |
 | [Azure Managed Identity Review プラグイン](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review_ja) | 2026-10-07 | [Issue #91](https://github.com/tfsugjp/skills/issues/91) | [English](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review) |
 | [Native Container CLI スキル](https://github.com/tfsugjp/skills/wiki/native-container-cli_ja) | 2026-11-01 | [Issue #99](https://github.com/tfsugjp/skills/issues/99) | — |
+| [.NET / Azure 教訓プラグイン](https://github.com/tfsugjp/skills/wiki/dotnet-azure-lessons_ja) | 2026-11-10 | [Issue #107](https://github.com/tfsugjp/skills/issues/107) | [English](https://github.com/tfsugjp/skills/wiki/dotnet-azure-lessons) |
 
 ## Documentation & Workflow
 

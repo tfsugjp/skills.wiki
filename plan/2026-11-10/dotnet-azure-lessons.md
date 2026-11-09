@@ -1,0 +1,58 @@
+# .NET / Azure Lessons Plugin
+
+[日本語](https://github.com/tfsugjp/skills/wiki/dotnet-azure-lessons_ja)
+
+## Summary
+
+Add a `dotnet-azure-lessons` plugin that turns recurring corrections from past agent sessions into checkable rules for .NET, Azure, and PowerShell work. Nine phase-specific skills and a read-only reviewer agent keep the same mistakes from coming back.
+
+## Tracking
+
+| Type | Issue |
+|---|---|
+| Parent | [Issue #107](https://github.com/tfsugjp/skills/issues/107) |
+| Sub-issue | [Issue #108](https://github.com/tfsugjp/skills/issues/108) |
+| Sub-issue | [Issue #109](https://github.com/tfsugjp/skills/issues/109) |
+| Sub-issue | [Issue #110](https://github.com/tfsugjp/skills/issues/110) |
+| Sub-issue | [Issue #111](https://github.com/tfsugjp/skills/issues/111) |
+
+## Background
+
+- Redo requests, user corrections, and reviewer, Copilot, and Codex findings were extracted from agent sessions across 17 projects; about 70 cases remained after merging duplicates.
+- The most frequent groups were review-thread and issue handling (about 20), UI and real-instance verification, documentation drift, CI/CD secrets and platform coverage, and Visual Studio Remote UI binding.
+- Many failures were reported as done after a build or a fake-server test passed, and were then found on the real CLI or in the Experimental instance.
+
+## Design
+
+- Placement: new plugin `plugins/dotnet-azure-lessons/`, registered in the Claude/Copilot and Codex marketplaces. Skills are written in English under the MIT license; plans have Japanese translations.
+- Skills, split by the phase in which they load:
+
+| Skill | Loads when |
+|---|---|
+| `dotnet-architecture-design` | Designing or revising .NET / Azure architecture, ADRs, or version support |
+| `dotnet-coding` | Writing C# for async RPC, notifications, collections, parsing, or CLIs |
+| `vs-extension-remote-ui` | Editing VisualStudio.Extensibility Remote UI view models or XAML |
+| `powershell-scripting` | Writing PowerShell scripts that filter, write files, or locate tools |
+| `dotnet-debugging` | Investigating a failure, a CI break, or behavior that differs from tests |
+| `dotnet-testing` | Writing tests or deciding whether a change is verified |
+| `dotnet-documentation` | Editing README, setup guides, XML docs, or Wiki content alongside code |
+| `dotnet-ci-cd` | Editing GitHub Actions or Azure Pipelines definitions and packaging |
+| `pr-issue-workflow` | Handling review threads, commits, merges, and issue closure |
+
+- Each SKILL.md contains: when to use, when not to use (with hand-offs to `windows-shell-safety`, `github-pull-request`, `github-plan-issues`, `azure-devops-pipelines`, `project-documentation`, and `nuget-validate`), rules with a check and a reason, and a done checklist.
+- Agent `dotnet-lessons-reviewer.agent.md`: chooses the applicable skills for a diff, checks the diff against their done checklists, and reports findings without editing files.
+- Project names, host names, domains, and URLs from the source sessions are generalized and not published.
+
+## Implementation phases
+
+1. Design and coding skills (#108).
+2. Verification skills (#109).
+3. PR/Issue workflow skill and reviewer agent (#110).
+4. Manifests, marketplace registration, and repository docs (#111).
+
+## Verification
+
+- `python3 scripts/validate_marketplaces.py` succeeds.
+- A search for URLs and private host names under the plugin directory finds nothing.
+- Each skill description names its phase and distinctive terms, and its when-not-to-use section names the neighboring skills, so that one prompt does not load every skill.
+- The reviewer agent checks the diff before the work is reported as done.
