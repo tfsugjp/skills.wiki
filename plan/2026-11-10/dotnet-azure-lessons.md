@@ -19,6 +19,7 @@ Add a `dotnet-azure-lessons` plugin that turns recurring corrections from past a
 ## Background
 
 - Redo requests, user corrections, and reviewer, Copilot, and Codex findings were extracted from agent sessions across 17 projects; about 70 cases remained after merging duplicates.
+- The rules were cross-checked against Claude Code and Codex sessions from a second workstation (13 projects). This added lessons on bounded external waits, fork pull-request and release settings, package installation checks, testing on the user's instance with their exact command, checklist synchronization, stacked PR retargeting, and respecting what the user reserved; corrected rules the history contradicted; and merged rules duplicated between skills so each has one owner.
 - The most frequent groups were review-thread and issue handling (about 20), UI and real-instance verification, documentation drift, CI/CD secrets and platform coverage, and Visual Studio Remote UI binding.
 - Many failures were reported as done after a build or a fake-server test passed, and were then found on the real CLI or in the Experimental instance.
 
