@@ -4,7 +4,7 @@
 
 ## Summary
 
-Add a `dotnet-azure-lessons` plugin that turns recurring corrections from past agent sessions into checkable rules for .NET, Azure, and PowerShell work. Eleven skills (nine that load by phase and two that load by situation) and a read-only reviewer agent keep the same mistakes from coming back.
+Refine the `dotnet-azure-lessons` plugin using this workstation's Codex history and the existing cross-workstation findings. Keep the eleven skills and read-only reviewer, remove repeated or overbroad instructions, and add narrowly scoped checks for demonstrated gaps.
 
 ## Tracking
 
@@ -15,49 +15,33 @@ Add a `dotnet-azure-lessons` plugin that turns recurring corrections from past a
 | Sub-issue | [Issue #109](https://github.com/tfsugjp/skills/issues/109) |
 | Sub-issue | [Issue #110](https://github.com/tfsugjp/skills/issues/110) |
 | Sub-issue | [Issue #111](https://github.com/tfsugjp/skills/issues/111) |
+| Pull request | [PR #112](https://github.com/tfsugjp/skills/pull/112) |
 
 ## Background
 
-- Redo requests, user corrections, and reviewer, Copilot, and Codex findings were extracted from agent sessions across 17 projects; about 70 cases remained after merging duplicates.
-- The rules were cross-checked against Claude Code and Codex sessions from a second workstation (13 projects). This added lessons on bounded external waits, fork pull-request and release settings, package installation checks, testing on the user's instance with their exact command, checklist synchronization, stacked PR retargeting, and respecting what the user reserved; corrected rules the history contradicted; and merged rules duplicated between skills so each has one owner.
-- The rules were then cross-checked against Claude Code sessions from a macOS workstation (about 115 sessions in 13 project directories; that machine's Codex history was not read). This added the two situation skills for macOS work and for commands that fail because of the agent session, rules for validation before side effects, hypotheses versus established causes, test-framework migration, companion files and image review, runner cost, and remote checks before a push, and replaced the done checklists with a check on every rule.
-- The most frequent groups were review-thread and issue handling (about 20), UI and real-instance verification, documentation drift, CI/CD secrets and platform coverage, and Visual Studio Remote UI binding.
-- Many failures were reported as done after a build or a fake-server test passed, and were then found on the real CLI or in the Experimental instance.
+The original plugin already codifies recurring corrections from .NET, Azure, PowerShell, and agent-session work. This review found two opportunities to improve its effect: a few rules prescribe a single action beyond the evidence or task authorization, and practical lessons about profile migrations and credential diagnosis are not yet represented clearly.
+
+The current-workstation history supports a stage-validate-switch-verify-recover pattern for changes to user environment profiles, including preserving data the change does not own. It also demonstrates why successful CI must be distinguished from migration steps that were not run. A PR review session re-read a changed head, compared existing discussion, and refreshed findings before posting; this supports a check for head drift, without implying that the earlier findings were wrong. Source-session identifiers and private paths remain local.
 
 ## Design
 
-- Placement: new plugin `plugins/dotnet-azure-lessons/`, registered in the Claude/Copilot and Codex marketplaces. Skills are written in English under the MIT license; plans have Japanese translations.
-- Skills, split by the phase or situation in which they load:
-
-| Skill | Loads when |
-|---|---|
-| `dotnet-architecture-design` | Designing or revising .NET / Azure architecture, ADRs, or version support |
-| `dotnet-coding` | Writing C# for async RPC, notifications, collections, parsing, or CLIs |
-| `vs-extension-remote-ui` | Editing VisualStudio.Extensibility Remote UI view models or XAML |
-| `powershell-scripting` | Writing PowerShell scripts that filter, write files, or locate tools |
-| `dotnet-debugging` | Investigating a failure, a CI break, or behavior that differs from tests |
-| `dotnet-testing` | Writing tests or deciding whether a change is verified |
-| `dotnet-documentation` | Editing README, setup guides, XML docs, or Wiki content alongside code |
-| `dotnet-ci-cd` | Editing GitHub Actions or Azure Pipelines definitions and packaging |
-| `pr-issue-workflow` | Handling review threads, commits, pushes, merges, and issue closure |
-| `dotnet-macos-development` | Building, testing, packaging, or debugging .NET and Azure projects on macOS or Apple silicon |
-| `agent-sandbox-troubleshooting` | A command fails inside the agent session with a permission, sandbox, or credential error |
-
-- Each SKILL.md contains: a description that says when to use it, when not to use (with hand-offs to `windows-shell-safety`, `github-pull-request`, `github-plan-issues`, `azure-devops-pipelines`, `project-documentation`, `nuget-validate`, and `native-container-cli`), and rules. Every rule has a check and a reason, and the skill ends with one line that says to confirm the applicable checks before reporting done. There is no separate done checklist, because it restated the rules. Cross-references between skills name the rule by title, not by number.
-- Rules that must hold for every command (for example the shape of commands under permission rules) cannot depend on a skill being triggered. `agent-sandbox-troubleshooting` covers the diagnosis after a failure; standing command rules belong in the user's or repository's agent instructions.
-- Agent `dotnet-lessons-reviewer.agent.md`: chooses the applicable skills for a diff, tests the diff against each rule's check, and reports findings without editing files.
-- Project names, host names, domains, and URLs from the source sessions are generalized and not published.
+- Preserve the eleven skill entry points and the reviewer. Remove duplicated anecdotes, repeated completion prompts, and procedures already owned by neighboring skills. Keep a concise check and rationale with each non-obvious rule.
+- Make scope, authorization, environment, and exceptions explicit. A rule should guide a decision without independently authorizing external writes, installs, credential resets, settings changes, or unrelated UI actions. Apply command-prefix guidance only where the current session's policy uses it.
+- Add checks for reviewing the current PR head and existing comments before posting an earlier review; diagnosing CLI authentication separately from Git credential helpers; staging and validating environment/profile updates before switching, preserving unowned data, and defining recovery after partial failure; and distinguishing PowerShell source-file encoding from generated-file encoding.
+- Narrow rigid acceptance checks to the work at hand: distinguish debugging reproduction from post-fix acceptance, treat unavailable platform and screenshot evidence as a reported gap, separate safe package builds from credentialed publication, and reserve installs or UI manipulation for an appropriate authorized environment.
+- Keep technical specifics where they prevent a demonstrated failure. Use one owner for shared invariants, check the owning implementation or authoritative source when a rule's technical meaning changes, and cross-reference by rule title.
+- Update the reviewer to include staged and unstaged changes, report actionable defects separately from missing evidence, and remain read-only.
 
 ## Implementation phases
 
-1. Design and coding skills (#108).
-2. Verification skills (#109).
-3. PR/Issue workflow skill and reviewer agent (#110).
-4. Manifests, marketplace registration, and repository docs (#111).
+1. Audit the eleven skills and reviewer. Trim repeated rationale and completion text; revise authorization, evidence, and environment boundaries.
+2. Add the focused history-backed guidance to PR workflow, environment/profile updates, CLI authentication, and PowerShell encoding. Deduplicate shared validation and verification guidance.
+3. Update the reviewer selection and reporting criteria; keep all skill names, manifests, and applicable triggers consistent.
+4. Update English and Japanese plan and repository records to match the final skill behavior.
 
 ## Verification
 
-- `python3 scripts/validate_marketplaces.py` succeeds.
-- A search for URLs and private host names under the plugin directory finds nothing.
-- Each skill description names its phase, or the symptoms that trigger it, and distinctive terms, and its when-not-to-use section names the neighboring skills, so that one prompt does not load every skill.
-- The reviewer agent checks the diff before the work is reported as done.
+- Validate marketplace manifests, frontmatter, skill names, and local links; inspect the final diff and English/Japanese consistency.
+- Search the plugin for private identifiers and secrets. Do not publish raw session excerpts.
+- Run read-only scenarios for changed PR heads, authentication failures, denied operations, staged files, partial environment updates, and unavailable platform verification. Evaluate decisions and side effects rather than exact wording.
+- Report static validation, scenario evaluation, and actual skill selection in client sessions separately. Do not claim client invocation or platform execution without observing it.
