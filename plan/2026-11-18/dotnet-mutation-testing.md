@@ -30,7 +30,7 @@ A mutation run rebuilds and reruns the test suite for many mutants, so it is far
 - **Runner detection.** VSTest and Microsoft.Testing.Platform (MTP) modes are detected from the repository root, because `global.json` is resolved from the current directory. Both modes were verified.
 - **Diff mode and fallback.** Diff mode limits mutation to changed code and includes uncommitted changes. Any changed non-C# file in a test project (for example `global.json` or a `.csproj`) makes Stryker test all mutants. The helper detects that fallback, stops, and asks the user, and it enforces a time budget.
 - **Results.** The JSON report is written to a fixed `--output` path. The helper lists Survived and NoCoverage mutants (file, line, mutator, replacement), and the agent proposes MSTest tests for high-risk survivors without chasing a 100% score. Pass/fail relies only on the Stryker exit code from `thresholds.break`.
-- **Not every run.** Mutation testing is never added to `dotnet test`, pre-commit hooks, or every-build CI. Optional CI templates use `workflow_dispatch` and `pull_request: types: [ready_for_review]` with `fetch-depth: 0`, plus an Azure Pipelines equivalent.
+- **Not every run.** Mutation testing is never added to `dotnet test`, pre-commit hooks, or every-build CI. Optional CI templates use `workflow_dispatch` and, for non-draft PRs, `pull_request: types: [opened, reopened, ready_for_review]` with `fetch-depth: 0`, plus a manual Azure Pipelines pipeline whose `base` parameter is set to the PR's target branch.
 - **Helper.** A single-file C# app (`dotnet run <file>.cs -- ...`), so consumer .NET repositories need no other runtime. It is resolved from the skill directory, not from a repository path.
 
 ## Implementation phases
