@@ -15,6 +15,7 @@ Implementation plans for this repository, organized by category. Each plan recor
 | [Azure Managed Identity Review Plugin](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review) | 2026-10-07 | [Issue #91](https://github.com/tfsugjp/skills/issues/91) | [日本語](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review_ja) |
 | [Native Container CLI (Japanese only)](https://github.com/tfsugjp/skills/wiki/native-container-cli_ja) | 2026-11-01 | [Issue #99](https://github.com/tfsugjp/skills/issues/99) | [日本語](https://github.com/tfsugjp/skills/wiki/native-container-cli_ja) |
 | [.NET / Azure Lessons Plugin](https://github.com/tfsugjp/skills/wiki/dotnet-azure-lessons) | 2026-11-11 | [Issue #107](https://github.com/tfsugjp/skills/issues/107) | [日本語](https://github.com/tfsugjp/skills/wiki/dotnet-azure-lessons_ja) |
+| [.NET Mutation Testing Plugin](https://github.com/tfsugjp/skills/wiki/dotnet-mutation-testing) | 2026-11-18 | [Issue #113](https://github.com/tfsugjp/skills/issues/113) | [日本語](https://github.com/tfsugjp/skills/wiki/dotnet-mutation-testing_ja) |
 
 ## Documentation & Workflow
 

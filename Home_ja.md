@@ -15,6 +15,7 @@
 | [Azure Managed Identity Review プラグイン](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review_ja) | 2026-10-07 | [Issue #91](https://github.com/tfsugjp/skills/issues/91) | [English](https://github.com/tfsugjp/skills/wiki/azure-managed-identity-review) |
 | [Native Container CLI スキル](https://github.com/tfsugjp/skills/wiki/native-container-cli_ja) | 2026-11-01 | [Issue #99](https://github.com/tfsugjp/skills/issues/99) | — |
 | [.NET / Azure 教訓プラグイン](https://github.com/tfsugjp/skills/wiki/dotnet-azure-lessons_ja) | 2026-11-11 | [Issue #107](https://github.com/tfsugjp/skills/issues/107) | [English](https://github.com/tfsugjp/skills/wiki/dotnet-azure-lessons) |
+| [.NET ミューテーションテスト プラグイン](https://github.com/tfsugjp/skills/wiki/dotnet-mutation-testing_ja) | 2026-11-18 | [Issue #113](https://github.com/tfsugjp/skills/issues/113) | [English](https://github.com/tfsugjp/skills/wiki/dotnet-mutation-testing) |
 
 ## Documentation & Workflow
 
