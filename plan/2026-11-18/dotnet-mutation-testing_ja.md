@@ -30,7 +30,7 @@
 - **ランナーの判定。** `global.json` はカレントディレクトリから解決されるため、VSTest と Microsoft.Testing.Platform（MTP）のどちらのモードかをリポジトリのルートで判定します。両モードとも検証済みです。
 - **差分モードと全件実行への切り替わり。** 差分モードは変更コードだけを対象にし、未コミットの変更も含みます。テストプロジェクト内の C# 以外のファイル（`global.json` や `.csproj` など）が変更されると、Stryker はすべてのミュータントをテストします。補助ツールはこの切り替わりを検出して停止し、ユーザーに確認します。また実行時間の上限を設けます。
 - **結果。** JSON レポートを固定の `--output` パスに出力します。補助ツールは Survived と NoCoverage のミュータント（ファイル、行、変異の種類、置換内容）を一覧にし、エージェントはリスクの高い生存ミュータントを検出する MSTest テストを提案します。スコア 100% は目指しません。合否は `thresholds.break` による Stryker の exit code だけで判定します。
-- **毎回は実行しない。** `dotnet test`、pre-commit フック、毎回のビルドを行う CI には組み込みません。任意の CI テンプレートは `workflow_dispatch` と、ドラフトでない PR に対する `pull_request: types: [opened, reopened, ready_for_review]` を使い、`fetch-depth: 0` を指定します。Azure Pipelines 版は手動実行とし、`base` パラメーターに PR のターゲットブランチを指定します。
+- **毎回は実行しない。** `dotnet test`、pre-commit フック、毎回のビルドを行う CI には組み込みません。任意の CI テンプレートは `workflow_dispatch` と、ドラフトでない PR に対する `pull_request: types: [opened, reopened, ready_for_review]` を使い、`fetch-depth: 0` を指定します。Azure Pipelines 版は手動実行とし、`base` パラメーターに PR のターゲットブランチを指定します。どちらも補助ツールのコピー（`eng/mutation-run.cs`）を実行するので、CI でも全件実行への切り替わりでの停止、実行時間の上限、ランナーの判定が働きます。ベースブランチ名は検証済みの環境変数で渡し、スクリプトの本文には直接埋め込みません。
 - **補助ツール。** 単一ファイルの C# アプリ（`dotnet run <file>.cs -- ...`）にして、利用側の .NET リポジトリにほかのランタイムを必要としないようにします。リポジトリのパスではなく、スキルのディレクトリから解決します。
 
 ## 実装フェーズ
