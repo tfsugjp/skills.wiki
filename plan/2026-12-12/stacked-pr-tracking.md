@@ -16,3 +16,12 @@ Separate tasks, automated checks and manual checks in the tracking record. Verif
 2. Review Azure Boards, Repos and Wiki linking and retargeting instructions.
 3. Align shared guidance and initialization templates. Run plugin validation and regression tests.
 4. Compare English and Japanese guides and release notes.
+
+## PR stack #141
+
+| Review and merge order | Layer | Issue | PR | Head | Base | Depends on |
+|---|---|---|---|---|---|---|
+| 1 | GitHub | [#133](https://github.com/tfsugjp/skills/issues/133) | [#137](https://github.com/tfsugjp/skills/pull/137) | `codex/133-github-stack` | `main` | — |
+| 2 | Azure DevOps | [#134](https://github.com/tfsugjp/skills/issues/134) | [#138](https://github.com/tfsugjp/skills/pull/138) | `codex/134-azure-stack` | `codex/133-github-stack` | #137 |
+| 3 | Shared rules | [#135](https://github.com/tfsugjp/skills/issues/135) | [#139](https://github.com/tfsugjp/skills/pull/139) | `codex/135-shared-policy` | `codex/134-azure-stack` | #138 |
+| 4 | Documentation | [#136](https://github.com/tfsugjp/skills/issues/136) | [#140](https://github.com/tfsugjp/skills/pull/140) | `codex/136-workflow-docs` | `codex/135-shared-policy` | #139 |

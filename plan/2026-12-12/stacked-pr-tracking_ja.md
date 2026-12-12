@@ -16,3 +16,12 @@
 2. Azure Boards、Repos、Wiki のリンクと対象ブランチ変更手順を照合する。
 3. 共通ルールと初期化テンプレートを揃え、プラグイン検証と回帰テストを行う。
 4. 日英のガイドと変更履歴を照合する。
+
+## PR スタック #141
+
+| レビュー・マージ順 | 対象 | Issue | PR | 作業ブランチ | マージ先 | 依存先 |
+|---|---|---|---|---|---|---|
+| 1 | GitHub | [#133](https://github.com/tfsugjp/skills/issues/133) | [#137](https://github.com/tfsugjp/skills/pull/137) | `codex/133-github-stack` | `main` | — |
+| 2 | Azure DevOps | [#134](https://github.com/tfsugjp/skills/issues/134) | [#138](https://github.com/tfsugjp/skills/pull/138) | `codex/134-azure-stack` | `codex/133-github-stack` | #137 |
+| 3 | 共通ルール | [#135](https://github.com/tfsugjp/skills/issues/135) | [#139](https://github.com/tfsugjp/skills/pull/139) | `codex/135-shared-policy` | `codex/134-azure-stack` | #138 |
+| 4 | 日英文書 | [#136](https://github.com/tfsugjp/skills/issues/136) | [#140](https://github.com/tfsugjp/skills/pull/140) | `codex/136-workflow-docs` | `codex/135-shared-policy` | #139 |
