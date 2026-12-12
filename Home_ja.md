@@ -29,3 +29,4 @@
 | [GitHub PR の閉鎖キーワードとリポジトリテンプレート](https://github.com/tfsugjp/skills/wiki/github-pr-closing-keywords_ja) | 2026-10-11 | [Issue #97](https://github.com/tfsugjp/skills/issues/97) | [English](https://github.com/tfsugjp/skills/wiki/github-pr-closing-keywords) |
 | [PR の受け入れ基準と追跡リンク](https://github.com/tfsugjp/skills/wiki/pr-acceptance-tracking_ja) | 2026-11-02 | [Issue #103](https://github.com/tfsugjp/skills/issues/103) | [English](https://github.com/tfsugjp/skills/wiki/pr-acceptance-tracking) |
 | [GitHub Issue ステータス スキル](https://github.com/tfsugjp/skills/wiki/github-issue-status_ja) | 2026-11-28 | [Issue #126](https://github.com/tfsugjp/skills/issues/126) | [English](https://github.com/tfsugjp/skills/wiki/github-issue-status) |
+| [PR の分割と作業記録](https://github.com/tfsugjp/skills/wiki/stacked-pr-tracking_ja) | 2026-12-12 | [Issue #132](https://github.com/tfsugjp/skills/issues/132) | [English](https://github.com/tfsugjp/skills/wiki/stacked-pr-tracking) |
