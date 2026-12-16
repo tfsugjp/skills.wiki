@@ -12,10 +12,10 @@ GitHub Issue と Azure Boards の Work Item を作成時にログインユーザ
 
 ### PR の構成
 
-| 順序 | 内容 | 作業ブランチ | ベース | Issue | 依存先 |
-|---|---|---|---|---|---|
-| 1 | スキルとテスト | codex/creation-assignment | main | [#143](https://github.com/tfsugjp/skills/issues/143) | — |
-| 2 | 利用者向け文書 | codex/creation-guidance | codex/creation-assignment | [#144](https://github.com/tfsugjp/skills/issues/144) | 1 |
+| 順序 | 内容 | 作業ブランチ | ベース | Issue | 依存先 | PR |
+|---|---|---|---|---|---|---|
+| 1 | スキルとテスト | codex/creation-assignment | main | [#143](https://github.com/tfsugjp/skills/issues/143) | — | #145 |
+| 2 | 利用者向け文書 | codex/creation-guidance | codex/creation-assignment | [#144](https://github.com/tfsugjp/skills/issues/144) | 1 | #146 |
 
 ## 背景
 
@@ -23,7 +23,7 @@ GitHub Issue と Azure Boards の Work Item を作成時にログインユーザ
 
 ## 設計
 
-リポジトリ所有者の種別を確認し、個人所有では認証ユーザーと所有者の一致を確認してユーザー設定を、組織所有では組織設定を参照する。書き込みセッションの GitHub ログイン名または Entra UPN と割り当て可否を確認する。明示指定を優先し、通常は GitHub テンプレートの担当者も保持する。本人確認や割り当てに失敗した場合は作成前に確認する。単独・親・子のすべてを対象とする。
+リポジトリ所有者の種別を確認し、個人所有では認証ユーザーと所有者の一致を確認してユーザー設定を、組織所有では組織設定を参照する。他ユーザー所有の個人リポジトリでは、確認済みのリポジトリ単位の型情報を使用する。書き込みセッションの GitHub ログイン名または Entra UPN と割り当て可否を確認する。明示指定を優先し、通常は GitHub テンプレートの担当者も保持する。本人確認や割り当てに失敗した場合は作成前に確認する。単独・親・子のすべてを対象とする。
 
 型で Start date と Target date の両方を書き込める場合に日程を提案する。それ以外は理由を伝え担当者設定を続ける。計画と稼働条件を優先し、既定は平日8時間とする。休暇と依存関係を反映し、子の工数と期間を重複なく集計する。時間、人日、前提、日付を提示し、承認された日付だけを書き込む。ポイントや工数は登録しない。保存結果を確認し、部分失敗時は ID で復旧する。
 
