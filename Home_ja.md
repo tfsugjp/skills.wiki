@@ -22,6 +22,7 @@
 
 | プラン | 日付 | 追跡 | English |
 |---|---|---|---|
+| [PR 作成前の相互レビュー](https://github.com/tfsugjp/skills/wiki/cross-agent-pr-reviews_ja) | 2026-12-20 | [Issue #148](https://github.com/tfsugjp/skills/issues/148) | [English](https://github.com/tfsugjp/skills/wiki/cross-agent-pr-reviews) |
 | [GitHub Wiki 計画リンクとカテゴリ別インデックス](https://github.com/tfsugjp/skills/wiki/github-wiki-plan-links-and-category-indexes_ja) | 2026-09-23 | [Issue #61](https://github.com/tfsugjp/skills/issues/61) | [English](https://github.com/tfsugjp/skills/wiki/github-wiki-plan-links-and-category-indexes) |
 | [Azure DevOps の UTF-8 ファイル経由リクエスト](https://github.com/tfsugjp/skills/wiki/azure-devops-utf8-file-based-requests_ja) | 2026-09-23 | [Issue #66](https://github.com/tfsugjp/skills/issues/66) | [English](https://github.com/tfsugjp/skills/wiki/azure-devops-utf8-file-based-requests) |
 | [Azure DevOps Wiki のリポジトリ階層](https://github.com/tfsugjp/skills/wiki/azure-devops-wiki-repository-hierarchy_ja) | 2026-10-04 | [Issue #73](https://github.com/tfsugjp/skills/issues/73) | [English](https://github.com/tfsugjp/skills/wiki/azure-devops-wiki-repository-hierarchy) |
