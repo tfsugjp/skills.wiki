@@ -14,7 +14,7 @@ GitHub または Azure Repos の PR 作成前に実装担当を判定し、も�
 
 | 層 | Head | Base | Issue | 依存 |
 |---|---|---|---|---|
-| 共通スキルとテスト | codex/149-cross-agent-review | main | #149 | なし |
-| PR 手順統合 | codex/150-pr-review-integration | codex/149-cross-agent-review | #150 | #149 |
+| 共通スキルとテスト | codex/149-cross-agent-review | main | #149、[PR #151](https://github.com/tfsugjp/skills/pull/151) | なし |
+| PR 手順統合 | codex/150-pr-review-integration-ready | codex/149-cross-agent-review | #150、[PR #152](https://github.com/tfsugjp/skills/pull/152) | #149 |
 
 実行環境の選択、読み取り専用、失敗時の報告、両 PR 手順を検証する。実環境の連携も可能な範囲で確認する。

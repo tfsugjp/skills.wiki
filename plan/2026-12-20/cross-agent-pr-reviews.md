@@ -14,7 +14,7 @@ Before creating a GitHub or Azure Repos PR, identify the implementing agent and 
 
 | Layer | Head | Base | Issue | Dependency |
 |---|---|---|---|---|
-| Shared skill and tests | codex/149-cross-agent-review | main | #149 | None |
-| PR workflow integration | codex/150-pr-review-integration | codex/149-cross-agent-review | #150 | #149 |
+| Shared skill and tests | codex/149-cross-agent-review | main | #149, [PR #151](https://github.com/tfsugjp/skills/pull/151) | None |
+| PR workflow integration | codex/150-pr-review-integration-ready | codex/149-cross-agent-review | #150, [PR #152](https://github.com/tfsugjp/skills/pull/152) | #149 |
 
 Verify agent selection, read-only behavior, failure reporting and both PR entry points. Verify live integrations where available.
